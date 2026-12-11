@@ -1,5 +1,5 @@
 # Stage 1: Build HoloStudio3D Linux CLI + DiscImageStudio CLI natively on .NET 10
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS dotnet-build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS dotnet-build
 WORKDIR /src
 
 RUN apt-get update && apt-get install -y --no-install-recommends git && rm -rf /var/lib/apt/lists/*
