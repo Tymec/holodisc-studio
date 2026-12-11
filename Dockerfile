@@ -19,7 +19,7 @@ RUN dotnet publish /src/HoloStudio3D/src/DiscImageStudio.Cli/DiscImageStudio.Cli
     -o /out/disc-image-studio
 
 # Stage 2: Slim Python runtime with disc-probe, xorriso, and WebUI
-FROM python:3.12-slim
+FROM python:3.13-slim
 
 ENV PYTHONDONTWRITEBYTECODE=1 \
     PYTHONUNBUFFERED=1 \
